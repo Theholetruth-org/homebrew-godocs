@@ -1,7 +1,7 @@
 class HoledocsNightly < Formula
   desc "Evidence-ETL CLI (nightly build from main) -- split, Bates-stamp, and RAG-chunk PDF disclosure bundles"
   homepage "https://github.com/Theholetruth-org/Hole-GoDocs"
-  version "2026.12.02"
+  version "2026.12.03"
   license :cannot_represent
 
   depends_on "mupdf-tools"
@@ -12,20 +12,20 @@ class HoledocsNightly < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Theholetruth-org/Hole-GoDocs/releases/download/nightly/godocs-nightly-macos-arm64.tar.gz"
-      sha256 "fdb209a1156f9ef4f4e2ece92a063a075b0c634575ac52f5284f3e731e1932ff"
+      sha256 "04cc9c208df68b8cfcac61483de8faafe72d3af148824fa4c564468d624fbd62"
     else
       url "https://github.com/Theholetruth-org/Hole-GoDocs/releases/download/nightly/godocs-nightly-macos-amd64.tar.gz"
-      sha256 "d313d1a0cfd8f0880dfa24dd1e2f488f52fcd9feb5fbebc0975e3516251705f7"
+      sha256 "bfdb052e7f5d84af892ba43a7011068d94877c26a8c185ce2d09e93e7f284eaf"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Theholetruth-org/Hole-GoDocs/releases/download/nightly/godocs-nightly-linux-arm64.tar.gz"
-      sha256 "ec8914c6aea04c43d3230717b9a5a2dbb470eabfe578fc8f5a54c2cda7e98d66"
+      sha256 "569e55d65c2f2583d3fb75bec34f14c06323e088c18e19e68c3fa82749a00665"
     else
       url "https://github.com/Theholetruth-org/Hole-GoDocs/releases/download/nightly/godocs-nightly-linux-amd64.tar.gz"
-      sha256 "89aa02ae1d714f3c233cec99dde063ab705a69a3fb6ac655cf4e097eb78a7ac5"
+      sha256 "077caa260559123f1572c4ddfa6a87914376720f8df5ece6a786c77730a9e5bb"
     end
   end
 
